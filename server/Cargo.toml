@@ -23,8 +23,8 @@ include = [
 ]
 
 [dependencies]
-xapi-data = { path = "../data" }
-# xapi-data = "1.0.3"
+# xapi-data = { path = "../data" }
+xapi-data = "1.0.3"
 # xapi-interfaces = { path = "../interfaces" }
 # xapi-interfaces = "0.1.2"
 

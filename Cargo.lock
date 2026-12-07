@@ -4649,6 +4649,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "xapi-data"
+version = "1.0.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "80e44855ad5eb5b59ce2ec90ad648a1d83ab5aa49918baf4199e3d5453844860"
+dependencies = [
+ "chrono",
+ "email_address",
+ "iri-string",
+ "language-tags",
+ "mime",
+ "semver",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "speedate",
+ "thiserror 2.0.21",
+ "tracing",
+ "unicase",
+ "url",
+ "uuid",
+]
+
+[[package]]
 name = "xapi-interfaces"
 version = "0.1.3"
 
@@ -4684,7 +4707,7 @@ dependencies = [
  "uuid",
  "wasmtime",
  "wasmtime-wasi",
- "xapi-data",
+ "xapi-data 1.0.3 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
