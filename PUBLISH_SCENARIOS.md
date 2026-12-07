@@ -62,12 +62,12 @@ the publishing process.
 ## Before publishing any crate
 
 Make sure affected crates, where referenced, are specified as `path` dependencies
-not w/ fixed versions. For example, when working on `xapi-interfaces`, then in
+not w/ fixed versions. For example, when working on `xapi-data`, then in
 `/server/Cargo.toml` use...
 
 ```toml
-xapi-interfaces = { path = "../interfaces" }
-# xapi-interfaces = "0.1.0"
+xapi-data = { path = "../data" }
+# xapi-data = "..."
 ```
 
 After working on one or more members of this workspace and before publishing
@@ -92,7 +92,7 @@ use...
 
 ```toml
 xapi-data = { path = "../data" }
-# xapi-data = "1.0.0-rc.1"
+# xapi-data = "..."
 ```
 
 Assuming we're publishing `xapi-data` as version `1.0.0`...

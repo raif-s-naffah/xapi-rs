@@ -2,7 +2,7 @@
 name = "xapi-data"
 description = "Rust bindings for the Experience API (xAPI) data structures"
 license.workspace = true
-version = "1.0.2"
+version = "1.0.3"
 authors.workspace = true
 edition.workspace = true
 repository.workspace = true
@@ -20,7 +20,6 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 serde_with = { workspace = true }
 speedate = { workspace = true }
-take_mut = { workspace = true }
 thiserror = { workspace = true }
 tracing = { workspace = true }
 unicase = { workspace = true }

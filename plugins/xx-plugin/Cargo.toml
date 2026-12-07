@@ -1,7 +1,7 @@
 [package]
 name = "xx-plugin"
 description = "Hashing implementation using twox-hash"
-version = "0.1.1"
+version = "0.1.2"
 keywords = ["xAPI", "WASM", "WASIp1", "Hashing", "Plugin"]
 categories = ["wasm"]
 
@@ -12,7 +12,7 @@ license.workspace = true
 
 [dependencies]
 xapi-interfaces = { path = "../../interfaces" }
-# xapi-interfaces = "0.1.2"
+# xapi-interfaces = "0.1.3"
 twox-hash = { version = "2.1.5", default-features = false, features = ["xxhash32", "std"] }
 
 [lib]

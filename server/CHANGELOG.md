@@ -1,3 +1,10 @@
+# Version 0.3.3 (2026-12-08)
+
+* Use Rocket 5.4.
+* Use Rust 1.100.1.
+* Improve documentation.
+* Upgrade dependencies to latest versions.
+
 # Version 0.3.2 (2026-10-24)
 
 * Use Rocket 5.2 to address RUSTSEC-2026-0382.
